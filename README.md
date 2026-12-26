@@ -89,3 +89,7 @@ swift build && .build/debug/Holdpad --snapshot docs/images readme
 
 - Holdpad reads the trackpad through private Apple frameworks. That rules out the Mac App Store, and a macOS update could break it.
 - This is an early version. The shortcuts in the app templates haven't all been tried in every app, so [say so](../../issues) if one is wrong.
+
+## License
+
+[MIT](LICENSE). Use it, change it and share it, as long as you keep the copyright notice.
